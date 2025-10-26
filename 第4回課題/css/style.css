@@ -1,0 +1,262 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color:#1A48A6 ;
+    padding: 12px 0px;
+    position: fixed;
+    width: 100%;
+}
+
+.header_content{
+    display: flex;
+    justify-content: space-between;
+    max-width: 800px;
+    margin: 0 auto;
+    padding:0px 20px;
+}
+
+.img{
+    background-image: url(../img/kv.jpg);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    width: 400px;
+}
+
+li{
+    padding: 0px 16px;
+}
+
+a{
+    text-decoration: none;
+    color:white;
+}
+
+a:hover{
+    color: bisque;
+}
+
+.company{
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    margin-top: 64px;
+    padding: 12px 0px;
+}
+
+.company_description{
+    font-style: italic;
+    padding: 12px 0px;
+    margin-bottom: 64px;
+}
+
+.underline{
+    background-image: linear-gradient(to top, orange 0%, orange 40%, transparent 40%);
+}
+.service_title{
+    font-weight: bold;
+    font-size: 24px;
+}
+.service_content{
+    margin-top: 48px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.service_flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 6px;
+}
+
+.service{
+    border: 3px solid grey;
+    padding: 24px;
+    text-align: center;
+    width: 200px;
+    margin-top: 24px;
+    transition:all 0.3s ease-out;
+}
+
+.description{
+    border:3px solid grey;
+    margin-top: 12px;
+    padding: 8px;
+    margin: 5px;
+}
+
+#web:hover {
+    background-color: #b3ffff ;
+}
+
+#seo:hover {
+    background-color:#ffdea0  ;
+}
+
+#app:hover {
+    background-color: #a7ff99 ;
+}
+
+#web.selected {
+    background-color: #b3ffff;
+}
+
+#seo.selected {
+    background-color: #ffdea0;
+}
+
+#app.selected {
+    background-color: #a7ff99;
+}
+
+.inquiry{
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    width: 300px;
+    margin: 64px auto;
+}
+
+.inquiry_content{
+    text-align: left;
+}
+
+.inquiry_content div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px    
+}
+
+.label_title{
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.inquiry_name{
+    margin-top: 24px;
+}
+
+.required{
+    font-size: 10px;
+    color: red;
+}
+
+.tel_span{
+    color:rgb(117, 115, 115);
+    font-size: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="submit"],
+select {
+    height: 30px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.hamburger{
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+    padding: 10px;
+}
+
+.menu-toggle{
+    display: none;
+}
+
+.nav-menu{
+    display: none;
+}
+
+
+@media screen and (max-width: 600px) {
+    .nav-menu{
+        display: none;
+        flex-direction: column;
+        background-color: #1A48A6;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+    }
+
+    .menu-toggle:checked + .hamburger + .nav-menu {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-menu ul {
+        display: flex;
+        flex-direction: column;
+        list-style: none;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+
+    }
+
+    .nav-menu li {
+        text-align: center;
+        padding: 12px 0;
+        border-bottom: 1px solid white;
+        border-top: 1px solid white;
+    }
+
+    .nav-menu a {
+        color: white;
+        text-decoration: none;
+        display: inline-block;
+        text-align: center;
+    }
+
+    .none{
+        display: none;
+    }
+
+    .service_flex{
+        flex-flow:column;
+        gap: 16px;
+        max-width: 300px;
+        margin: 0 auto ;
+    }
+
+    header a{
+        margin: auto 0;
+    }
+}
+
+@media screen and (max-width: 360px){
+    h1{
+        font-size: 24px;
+    }
+}
+
+.thanks{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
